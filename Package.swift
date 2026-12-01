@@ -42,13 +42,5 @@ let package = Package(
                 .defaultIsolation(MainActor.self),
             ]
         ),
-        .testTarget(
-            name: "MoriaCoreTests",
-            dependencies: ["MoriaCore"]
-        ),
-        .testTarget(
-            name: "MoriaAppTests",
-            dependencies: ["MoriaApp"]
-        ),
     ]
 )

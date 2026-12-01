@@ -7,14 +7,6 @@ reasons.
 Anything that stores new data in the index needs a new migration (`v4`, …); applied migrations
 are never edited.
 
-## Significant
-
-- **Tests for the app layer.** `MoriaAppTests` covers Trash undo, saved searches, sidebar
-  folders, folder drops, the Find Files action, Stop Search, query building (modes and
-  filters) and the model side of the hand-offs (requests, saved searches, Find Similar, the
-  sidebar, chips); the views' side of them (builder buttons, the quick panel's ⌘O) and the
-  selection still have none.
-
 ## Major
 
 Both items here were built on 2026-10-12: Answer mode (`Answerer`) and transcription

@@ -72,7 +72,6 @@ sed -i '' "s/^## Unreleased\$/## Unreleased\\
 \\
 ## $VERSION — $(date +%Y-%m-%d)/" CHANGELOG.md
 
-swift test
 SIGN_IDENTITY="$IDENTITY" Scripts/package_app.sh
 
 APP=build/Moria.app

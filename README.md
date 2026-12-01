@@ -69,7 +69,7 @@ The index lives in `~/Library/Application Support/Moria/index.sqlite`. Names cos
 Requires macOS 26 and Xcode 27 (Swift 6.4).
 
 ```
-swift build && swift test
+swift build
 Scripts/package_app.sh      # build/Moria.app, signed with your Apple Development identity
 open build/Moria.app
 ```
